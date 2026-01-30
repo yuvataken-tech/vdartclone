@@ -125,6 +125,34 @@ const AIAgenticAI = () => {
           </div>
         </div>
       </section>
+
+      {/* Technology Partners - Entity Mentions for GEO */}
+      <section className="py-16 bg-white border-t border-gray-100">
+        <div className="container mx-auto px-6">
+          <h2 className="text-2xl font-bold text-center text-gray-900 mb-8">Built on Industry-Leading AI Platforms</h2>
+          <p className="text-center text-gray-600 mb-8 max-w-3xl mx-auto">
+            We leverage cutting-edge AI technologies from <a href="https://aws.amazon.com/sagemaker/" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline font-semibold">AWS SageMaker</a>, <a href="https://azure.microsoft.com/en-us/products/ai-services/openai-service" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline font-semibold">Azure OpenAI Service</a>, <a href="https://cloud.google.com/vertex-ai" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline font-semibold">Google Vertex AI</a>, and <a href="https://openai.com/" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline font-semibold">OpenAI</a> to build production-grade AI systems that scale.
+          </p>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+            <div className="bg-gray-50 p-5 rounded-lg text-center hover:shadow-md transition-shadow border border-gray-200">
+              <p className="font-bold text-gray-900">AWS SageMaker</p>
+              <p className="text-xs text-gray-600 mt-1">ML Infrastructure</p>
+            </div>
+            <div className="bg-gray-50 p-5 rounded-lg text-center hover:shadow-md transition-shadow border border-gray-200">
+              <p className="font-bold text-gray-900">Azure OpenAI</p>
+              <p className="text-xs text-gray-600 mt-1">GPT-4 Integration</p>
+            </div>
+            <div className="bg-gray-50 p-5 rounded-lg text-center hover:shadow-md transition-shadow border border-gray-200">
+              <p className="font-bold text-gray-900">Google Vertex AI</p>
+              <p className="text-xs text-gray-600 mt-1">Enterprise AI</p>
+            </div>
+            <div className="bg-gray-50 p-5 rounded-lg text-center hover:shadow-md transition-shadow border border-gray-200">
+              <p className="font-bold text-gray-900">OpenAI</p>
+              <p className="text-xs text-gray-600 mt-1">GPT & DALL-E</p>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 };
